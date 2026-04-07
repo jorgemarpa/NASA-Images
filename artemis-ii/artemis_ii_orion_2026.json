@@ -1,0 +1,2981 @@
+{
+    "collection": {
+        "version": "1.1",
+        "href": "http://images-api.nasa.gov/search?q=artemis+ii&description=orion&media_type=image&year_start=2026&year_end=2026&center=JSC",
+        "items": [
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e000190/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-02T00:00:00Z",
+                        "description": "art002e000190 (April 3, 2026) - A view of Earth taken by NASA astronaut and Artemis II Commander Reid Wiseman from one of the Orion spacecraft's four windows after completing the translunar injection burn on April 2, 2026.",
+                        "description_508": "015A5859.NEF",
+                        "keywords": [
+                            "NASA",
+                            "Artemis II",
+                            "Orion",
+                            "terminator line",
+                            "translunar injection",
+                            "Reid Wiseman"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e000190",
+                        "photographer": "NASA",
+                        "title": "Artemis II Captures the Terminator Line"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000190/art002e000190~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 188416,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000190/art002e000190~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 90112,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000190/art002e000190~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 25600,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000190/art002e000190~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 25600,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000190/art002e000190~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 1390592
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e000193/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-03T00:00:00Z",
+                        "description": "art002e000193 (April 3, 2026) - A view of a backlit Earth taken by NASA astronaut and Artemis II Commander Reid Wiseman from one of the Orion spacecraft's window after completing the translunar injection burn on April 2, 2026.",
+                        "description_508": "017A5561.NEF",
+                        "keywords": [
+                            "NASA",
+                            "Artemis II",
+                            "Translunar Injection",
+                            "Orion",
+                            "Reid Wiseman"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e000193",
+                        "photographer": "NASA",
+                        "title": "Artemis II Captures Dark Side of the Earth "
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000193/art002e000193~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 286720,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000193/art002e000193~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 99328,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000193/art002e000193~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 18432,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000193/art002e000193~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 18432,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000193/art002e000193~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 4823449
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e000191/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-02T00:00:00Z",
+                        "description": "art002e000191 (April 3, 2026) - A view of Earth taken by NASA astronaut and Artemis II commander Reid Wiseman from one of the Orion spacecraft's four main windows after completing the translunar injection burn on April 2, 2026.",
+                        "description_508": "017A5427.NEF",
+                        "keywords": [
+                            "Artemis II",
+                            "NASA",
+                            "Orion",
+                            "Reid Wiseman",
+                            "Translunar Injection Burn"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e000191",
+                        "photographer": "NASA",
+                        "title": "Artemis II Looking Back at Earth"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000191/art002e000191~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 130048,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000191/art002e000191~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 70656,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000191/art002e000191~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 24576,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000191/art002e000191~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 24576,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000191/art002e000191~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 974848
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e000192/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-03T00:00:00Z",
+                        "description": "art002e000192 (April 3, 2026) - A view of Earth taken by NASA astronaut and Artemis II Commander Reid Wiseman from one of the Orion spacecraft's window after completing the translunar injection burn on April 2, 2026. The image features two auroras (top right and bottom left) and zodiacal light (bottom right) is visible as the Earth eclipses the Sun. Venus is shown on the bottom right of the image.",
+                        "description_508": "017A5565.NEF",
+                        "keywords": [
+                            "NASA",
+                            "Artemis II",
+                            "Orion",
+                            "Reid Wiseman",
+                            "Translunar Injection"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e000192",
+                        "photographer": "NASA",
+                        "title": "Earth From the Perspective of Artemis II"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000192/art002e000192~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 392192,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000192/art002e000192~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 149504,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000192/art002e000192~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 33792,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000192/art002e000192~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 33792,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000192/art002e000192~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 6186598
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009210/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-06T00:00:00Z",
+                        "description": "art002e009210 (April 6, 2026) - Before going to sleep on flight day 5, the Artemis II crew snapped one more photo of the Moon, as it drew close in the window of the Orion spacecraft. Orion and the four humans aboard entered the lunar sphere of influence at 12:37 a.m. EDT on April 6, at the tail end of the fifth day of their mission. That marked the point at which the Moon's gravity had a stronger pull on the spacecraft than the Earth's. Artemis II's closet approach to the Moon will come on flight day 6, as they swing around the far side before beginning their journey back to Earth.  About an hour after entering the lunar sphere of influence, Artemis II Mission Specialist Christina Koch said, \"We are now falling to the Moon rather than rising away from Earth. It is an amazing milestone!\"",
+                        "description_508": "015A6684.NEF",
+                        "keywords": [
+                            "Artemis II",
+                            "Artemis II mission",
+                            "Artemis 2 mission",
+                            "Moon",
+                            "Orion"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009210",
+                        "photographer": "NASA",
+                        "title": "Goodnight Moon",
+                        "album": [
+                            "Artemis_II"
+                        ]
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009210/art002e009210~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 233472,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009210/art002e009210~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 130048,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009210/art002e009210~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 48128,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009210/art002e009210~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 48128,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009210/art002e009210~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 1470464
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009166/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-03T00:00:00Z",
+                        "description": "art002e009166 (April 3, 2026) - A sliver of Earth is illuminated against the blackness of space in this photo taken by an Artemis II crew member through an Orion spacecraft window on the third day of the mission. Credit: NASA",
+                        "description_508": "015A6113.NEF",
+                        "keywords": [
+                            "Artemis",
+                            "Artemis II",
+                            "Earth",
+                            "Orion"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009166",
+                        "title": "Eyes on Earth"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009166/art002e009166~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 74752,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009166/art002e009166~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 36864,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009166/art002e009166~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 11264,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009166/art002e009166~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 11264,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009166/art002e009166~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 704512
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009174/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-03T00:00:00Z",
+                        "description": "art002e009174 (April 3, 2026) - Peering out the window of the Orion spacecraft at a sliver of the Earth illuminated by the blackness of space. This image was taken by an Artemis II crew member on the third day of the mission. Credit: NASA",
+                        "description_508": "017A6145.NEF",
+                        "keywords": [
+                            "Artemis",
+                            "Artemis II",
+                            "Orion",
+                            "Earth"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009174",
+                        "title": "A Peek at Earth"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009174/art002e009174~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 56320,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009174/art002e009174~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 27648,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009174/art002e009174~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 9011,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009174/art002e009174~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 9011,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009174/art002e009174~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 399360
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009186/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-05T00:00:00Z",
+                        "description": "art002e009186 (April 5, 2026) - Peering out one of the four windows near the display console on the Orion spacecraft, the Earth is illuminated by the blackness of space and grows smaller as the crew journeys closer to the Moon. This image was taken by an Artemis II crew member on the fifth day of the mission. Credit: NASA",
+                        "description_508": "017A6460.NEF",
+                        "keywords": [
+                            "Artemis II",
+                            "Artemis",
+                            "Orion"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009186",
+                        "photographer": "NASA",
+                        "title": "One Day Closer to the Moon"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009186/art002e009186~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 59392,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009186/art002e009186~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 29696,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009186/art002e009186~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 10035,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009186/art002e009186~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 10035,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009186/art002e009186~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 457728
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009215/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-04T00:00:00Z",
+                        "description": "art002e009215 (April 6, 2026) - Artemis II crewmember sleeping bags are illuminated inside the Orion spacecraft on Flight Day 5 of the mission and ahead of the crew's lunar flyby on April 6, 2026.",
+                        "description_508": "IMG_0220.DNG",
+                        "keywords": [
+                            "Artemis II",
+                            "NASA",
+                            "Orion"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009215",
+                        "photographer": "NASA",
+                        "title": "Rest Before Lunar Flyby"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009215/art002e009215~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 158720,
+                        "height": 1440
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009215/art002e009215~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 82944,
+                        "height": 960
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009215/art002e009215~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 28672,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009215/art002e009215~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 28672,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009215/art002e009215~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3024,
+                        "width": 4032,
+                        "size": 732160
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e000180/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-03T00:00:00Z",
+                        "description": "art002e000180 (April 1, 2026) - This black and white image of Earth was captured by the optical navigation sensor on the exterior of the Orion spacecraft on the first day of the Artemis II mission, as the four astronauts inside were traveling farther than any humans have ventured in more than 50 years.",
+                        "description_508": "cmaopnav_20260402131722.tiff",
+                        "keywords": [
+                            "Artemis II",
+                            "Artemis II mission",
+                            "Artemis 2 mission",
+                            "Earth views"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e000180",
+                        "title": "Orion Looks Back at Earth",
+                        "album": [
+                            "Artemis_II"
+                        ]
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000180/art002e000180~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 76800,
+                        "height": 1517
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000180/art002e000180~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 37888,
+                        "height": 1011
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000180/art002e000180~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 11264,
+                        "height": 505
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000180/art002e000180~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 11264,
+                        "height": 505
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e000180/art002e000180~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 2048,
+                        "width": 2592,
+                        "size": 147456
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e004357/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-03T00:00:00Z",
+                        "description": "art002e004357 (April 3, 2026) - Orion snapped this high-resolution selfie in space with a camera mounted on one of its solar array wings during a routine external inspection of the spacecraft on the second day into the Artemis II mission.",
+                        "description_508": "cmasaw1_20260403123234_033.JPG",
+                        "keywords": [
+                            "Orion",
+                            "Artemis II",
+                            "Artemis",
+                            "NASA",
+                            "Orion Spacecraft"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e004357",
+                        "photographer": "NASA",
+                        "title": "Orion Snaps a Selfie During External Inspection"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004357/art002e004357~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 250880,
+                        "height": 1440
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004357/art002e004357~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 128000,
+                        "height": 960
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004357/art002e004357~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 39936,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004357/art002e004357~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 39936,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004357/art002e004357~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3000,
+                        "width": 4000,
+                        "size": 988160
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e004429/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-03T00:00:00Z",
+                        "description": "art002e004429 (April 3, 2026) - The Artemis II crew is en route to the Moon on the second flight day of the mission. This photo shows the Orion spacecraft with the Moon in the distance, as captured by a camera on the tip of one of its solar array wings.",
+                        "description_508": "cmasaw4_20260403141616_034.JPG",
+                        "keywords": [
+                            "Orion",
+                            "NASA",
+                            "Artemis",
+                            "Artemis II",
+                            "Orion Spacecraft"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e004429",
+                        "photographer": "NASA",
+                        "title": "Orion and the Moon on Flight Day 2"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004429/art002e004429~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 151552,
+                        "height": 1440
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004429/art002e004429~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 74752,
+                        "height": 960
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004429/art002e004429~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 22528,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004429/art002e004429~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 22528,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004429/art002e004429~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3000,
+                        "width": 4000,
+                        "size": 594944
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009007/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-02T00:00:00Z",
+                        "description": "art002e009007 (April 4, 2026) - NASA astronaut and Artemis II Commander Reid Wiseman peers out of one of the Orion spacecraft's main cabin windows, looking back at Earth, as the crew travels towards the Moon.",
+                        "description_508": "IMG_0168.DNG",
+                        "keywords": [
+                            "Artemis",
+                            "Artemis II",
+                            "Orion",
+                            "Reid Wiseman",
+                            "Earth"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009007",
+                        "title": "Home, Seen from Orion."
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009007/art002e009007~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1440,
+                        "size": 193536,
+                        "height": 1920
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009007/art002e009007~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 959,
+                        "size": 94208,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009007/art002e009007~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 479,
+                        "size": 27648,
+                        "height": 640
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009007/art002e009007~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 479,
+                        "size": 27648,
+                        "height": 640
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009007/art002e009007~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3088,
+                        "width": 2316,
+                        "size": 543744
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e004441/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-03T00:00:00Z",
+                        "description": "art002e00444 (April 3, 2026) - An illuminated sliver of Earth set against the blackness of space is seen through the window of the Orion spacecraft in this photograph from the Artemis II crew on the third day of their journey to the Moon.",
+                        "description_508": "019A0071.NEF",
+                        "keywords": [
+                            "Artemis II",
+                            "Artemis II Mission",
+                            "Artemis 2 Mission",
+                            "Orion",
+                            "Earth views"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e004441",
+                        "photographer": "NASA",
+                        "title": "A Crescent Earth",
+                        "album": [
+                            "Artemis_II"
+                        ]
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004441/art002e004441~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 45056,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004441/art002e004441~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 21504,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004441/art002e004441~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 6656,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004441/art002e004441~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 6656,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004441/art002e004441~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 5504,
+                        "width": 8256,
+                        "size": 1388544
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e004437/collection.json",
+                "data": [
+                    {
+                        "album": [
+                            "Artemis_II"
+                        ],
+                        "center": "JSC",
+                        "date_created": "2026-04-03T00:00:00Z",
+                        "description": "art002e004437 (April 3, 2026) - A sliver of Earth is illuminated against the blackness of space in this photo taken by an Artemis II crew member through an Orion spacecraft window on the third day of the mission.",
+                        "description_508": "015A6165.NEF",
+                        "keywords": [
+                            "Artemis II",
+                            "NASA",
+                            "Orion",
+                            "Earth"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e004437",
+                        "photographer": "NASA",
+                        "title": "Crescent Earth"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004437/art002e004437~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 45056,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004437/art002e004437~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 21504,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004437/art002e004437~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 6246,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004437/art002e004437~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 6246,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004437/art002e004437~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 315392
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009292/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-06T00:00:00Z",
+                        "description": "art002e009292 (April 6, 2026) \u2013 CSA (Canadian Space Agency) astronaut and Artemis II Mission Specialist Jeremy Hansen is seen taking images through the Orion spacecraft window early in the Artemis II lunar flyby.   Hansen and his fellow crewmates spent approximately seven hours taking turns at the Orion windows capturing science data to share with their team back on Earth.",
+                        "description_508": "019A1191.NEF",
+                        "keywords": [
+                            "Artemis",
+                            "Artemis II",
+                            "Jeremy Hansen",
+                            "Lunar Flyby",
+                            "Orion",
+                            "Orion Spacecraft"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009292",
+                        "photographer": "NASA",
+                        "title": "Framing the Shot"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009292/art002e009292~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 247808,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009292/art002e009292~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 100352,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009292/art002e009292~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 29696,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009292/art002e009292~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 29696,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009292/art002e009292~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 5504,
+                        "width": 8256,
+                        "size": 10276044
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009298/collection.json",
+                "data": [
+                    {
+                        "album": [
+                            "Artemis_II"
+                        ],
+                        "center": "JSC",
+                        "date_created": "2026-04-06T00:00:00Z",
+                        "description": "art002e009298 (April 6, 2026) \u2013 A close-up view from the Orion spacecraft during the Artemis II crew\u2019s lunar flyby on April 6, 2026, captures a total solar eclipse, with only part of the Moon visible in the frame as it fully obscures the Sun.  We see a glowing halo around the dark lunar disk. The science community is investigating whether this effect is due to the corona, zodiacal light, or a combination of the two.  From this deep-space vantage point, the Moon appeared large enough to sustain nearly 54 minutes of totality, far longer than total solar eclipses typically seen from Earth. The bright silver glint on the left edge of the image is the planet Venus. The round, dark gray feature visible along the Moon\u2019s horizon between the 9 and 10 o\u2019clock positions is Mare Crisium, a feature visible from Earth. We see faint lunar features because light reflected off of Earth provides a source of illumination. ",
+                        "description_508": "015B2234.NEF",
+                        "keywords": [
+                            "Artemis II",
+                            "Artemis II mission",
+                            "Arrtemis 2 mission",
+                            "lunar flyby",
+                            "solar eclipse"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009298",
+                        "photographer": "NASA",
+                        "title": "Artemis II Total Solar Eclipse, Partial Frame"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009298/art002e009298~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 242688,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009298/art002e009298~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 76800,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009298/art002e009298~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 11264,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009298/art002e009298~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 11264,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009298/art002e009298~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 4299161
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009272/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-06T00:00:00Z",
+                        "description": "art002e009272 (April 6, 2026) - Artemis II mission specialist and CSA (Canadian Space Agency) astronaut Jeremy Hansen peers out one of the Orion spacecraft's windows looking back at Earth ahead of the crew's lunar flyby on April 6, 2026.",
+                        "description_508": "015A6641.NEF",
+                        "keywords": [
+                            "Artemis II",
+                            "NASA",
+                            "Orion"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009272",
+                        "photographer": "NASA",
+                        "title": "Jeremy Hansen Looks Back Home "
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009272/art002e009272~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 126976,
+                        "height": 1920
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009272/art002e009272~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 853,
+                        "size": 71680,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009272/art002e009272~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 426,
+                        "size": 27648,
+                        "height": 640
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009272/art002e009272~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 426,
+                        "size": 27648,
+                        "height": 640
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009272/art002e009272~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 5568,
+                        "width": 3712,
+                        "size": 1035264
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e004462/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-04T00:00:00Z",
+                        "description": "art002e004462 (April 4, 2026) - A sliver of Earth is illuminated against the blackness of space in this photo taken by an Artemis II crew member through an Orion spacecraft window. Credit: NASA",
+                        "description_508": "015A6328.NEF",
+                        "keywords": [
+                            "Artemis",
+                            "Artemis II",
+                            "Orion",
+                            "Orion Spacecraft",
+                            "NASA",
+                            "Earth"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e004462",
+                        "photographer": "NASA",
+                        "title": "Our Home Planet"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004462/art002e004462~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 72704,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004462/art002e004462~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 34816,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004462/art002e004462~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 11264,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004462/art002e004462~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 11264,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004462/art002e004462~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 581632
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e004450/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-04T00:00:00Z",
+                        "description": "art002e004450 (April 4, 2026) - Earth is illuminated against the blackness of space in this photo taken by an Artemis II crew member through an Orion spacecraft window. Credit: NASA",
+                        "description_508": "015A6316.NEF",
+                        "keywords": [
+                            "Artemis II",
+                            "Artemis",
+                            "Orion",
+                            "Orion Spacecraft",
+                            "Earth",
+                            "NASA"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e004450",
+                        "photographer": "NASA",
+                        "title": "A Unique Perspective of Home"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004450/art002e004450~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 50176,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004450/art002e004450~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 23552,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004450/art002e004450~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 7168,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004450/art002e004450~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 7168,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004450/art002e004450~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 358400
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e008487/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-02T00:00:00Z",
+                        "description": "art002e008487 (April 4, 2026) - NASA astronaut and Artemis II mission specialist Christina Koch peers out of one of the Orion spacecraft's main cabin windows, looking back at Earth, as the crew travels towards the Moon.",
+                        "description_508": "IMG_0173.DNG",
+                        "keywords": [
+                            "NASA",
+                            "Artemis II",
+                            "Orion",
+                            "Christina Koch"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e008487",
+                        "photographer": "NASA",
+                        "title": "Spaceship Earth",
+                        "album": [
+                            "Artemis_II"
+                        ]
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e008487/art002e008487~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 168960,
+                        "height": 1440
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e008487/art002e008487~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 82944,
+                        "height": 959
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e008487/art002e008487~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 25600,
+                        "height": 479
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e008487/art002e008487~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 25600,
+                        "height": 479
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e008487/art002e008487~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 2316,
+                        "width": 3088,
+                        "size": 482304
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e008486/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-02T00:00:00Z",
+                        "description": "art002e008486 (April 4, 2026) - NASA astronaut and Artemis II Commander Reid Wiseman peers out of one of the Orion spacecraft's main cabin windows, looking back at Earth, as the crew travels towards the Moon.",
+                        "description_508": "IMG_0160.DNG",
+                        "keywords": [
+                            "NASA",
+                            "Artemis II",
+                            "Reid Wiseman",
+                            "Orion"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e008486",
+                        "photographer": "NASA",
+                        "title": "Thinking of You, Earth",
+                        "album": [
+                            "Artemis_II"
+                        ]
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e008486/art002e008486~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 180224,
+                        "height": 1440
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e008486/art002e008486~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 87040,
+                        "height": 959
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e008486/art002e008486~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 25600,
+                        "height": 479
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e008486/art002e008486~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 25600,
+                        "height": 479
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e008486/art002e008486~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 2316,
+                        "width": 3088,
+                        "size": 513024
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009273/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-06T00:00:00Z",
+                        "description": "art002e009273 (April 6, 2026) - Artemis II pilot and NASA astronaut Victor Glover peers out one of the Orion spacecraft's windows looking back at Earth ahead of the crew's lunar flyby on April 6, 2026.",
+                        "description_508": "015A6647.NEF",
+                        "keywords": [
+                            "NASA",
+                            "Artemis II",
+                            "Victor Glover",
+                            "Orion",
+                            "Earth"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009273",
+                        "photographer": "NASA",
+                        "title": "Reflections of Earth with Victor Glover"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009273/art002e009273~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 158720,
+                        "height": 1920
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009273/art002e009273~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 853,
+                        "size": 90112,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009273/art002e009273~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 426,
+                        "size": 34816,
+                        "height": 640
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009273/art002e009273~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 426,
+                        "size": 34816,
+                        "height": 640
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009273/art002e009273~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 5568,
+                        "width": 3712,
+                        "size": 1254400
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009274/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-06T00:00:00Z",
+                        "description": "art002e009274 (April 6, 2026) - Artemis II mission specialist and NASA astronaut Christina Koch looks out one of the Orion spacecraft's windows back at Earth ahead of the crew's lunar flyby on April 6, 2026.",
+                        "description_508": "015A6653.NEF",
+                        "keywords": [
+                            "NASA",
+                            "Artemis II",
+                            "Orion",
+                            "Christina Koch",
+                            "Earth"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009274",
+                        "photographer": "NASA",
+                        "title": "Home, Sweet Home"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009274/art002e009274~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 141312,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009274/art002e009274~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 80896,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009274/art002e009274~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 31744,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009274/art002e009274~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 31744,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009274/art002e009274~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 1049600
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009275/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-06T00:00:00Z",
+                        "description": "art002e009275 (April 6, 2026) - Artemis II commander and NASA astronaut Reid Wiseman looks out one of the Orion spacecraft's main cabin windows at the Moon ahead of the crew's lunar flyby on April 6, 2026.",
+                        "description_508": "015A6666.NEF",
+                        "keywords": [
+                            "NASA",
+                            "Artemis II",
+                            "Reid Wiseman",
+                            "Orion"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009275",
+                        "title": "Lunar Looking"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009275/art002e009275~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 106496,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009275/art002e009275~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 58368,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009275/art002e009275~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 21504,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009275/art002e009275~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 21504,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009275/art002e009275~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 846848
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e004439/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-03T00:00:00Z",
+                        "description": "art002e004439 (April 3, 2026) - CSA (Canadian Space Agency) astronaut Jeremy Hansen \u2013 in the center of the image \u2013 peers out the window of the Orion spacecraft on day 3 of NASA's Artemis II mission. The controls over the commander and pilot seats are illuminated in the foreground, but the cabin is otherwise dark to avoid unnecessary glares on the windows.",
+                        "description_508": "017A6174.NEF",
+                        "keywords": [
+                            "Artemis II",
+                            "Artemis II mission",
+                            "Artemis 2 mission",
+                            "Orion",
+                            "Jeremy Hansen"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e004439",
+                        "photographer": "NASA",
+                        "title": "CSA Astronaut Jeremy Hansen Takes a Look Through Orion's Window",
+                        "album": [
+                            "Artemis_II"
+                        ]
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004439/art002e004439~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 328704,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004439/art002e004439~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 122880,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004439/art002e004439~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 29696,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004439/art002e004439~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 29696,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004439/art002e004439~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 5662310
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e004438/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-03T00:00:00Z",
+                        "description": "art002e004438 (April 3, 2026) - A view of the Moon taken by an Artemis II crewmember through the window of the Orion spacecraft on the third day of the mission. The image includes a portion of the Orientale basin (far left), a first for humans and human eyes. Until today, only robotic imagers have seen this region of our Moon.",
+                        "description_508": "015A6207.NEF",
+                        "keywords": [
+                            "Artemis II",
+                            "NASA",
+                            "Orion",
+                            "Moon"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e004438",
+                        "photographer": "NASA",
+                        "title": "To the Moon",
+                        "album": [
+                            "Artemis_II"
+                        ]
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004438/art002e004438~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 48128,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004438/art002e004438~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 22528,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004438/art002e004438~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 6656,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004438/art002e004438~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 6656,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004438/art002e004438~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 336896
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/jsc2026e007422/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-02-11T00:00:00Z",
+                        "description": "jsc2026e007422 - NASA astronaut Christina Koch and Canadian Space Agency astronaut Jeremy Hansen take off on a T-38 training flight from Ellington Field on Feb. 11, 2026, as a waning crescent Moon hovers above. Koch and Hansen, along with NASA astronauts Reid Wiseman and Victor Glover, are part of NASA\u2019s Artemis II mission, the first crewed flight of the Space Launch System rocket and Orion spacecraft. Artemis II will fly around the Moon and back to test Orion\u2019s systems and capabilities before returning the crew to a splashdown off the California coast.",
+                        "location": "Ellington Field",
+                        "media_type": "image",
+                        "nasa_id": "jsc2026e007422",
+                        "photographer": "NASA/Brendan Finnegan",
+                        "title": "Artemis II Crew Trains on T-38"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/jsc2026e007422/jsc2026e007422~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1439,
+                        "size": 125952,
+                        "height": 1919
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/jsc2026e007422/jsc2026e007422~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 959,
+                        "size": 39936,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/jsc2026e007422/jsc2026e007422~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 479,
+                        "size": 11264,
+                        "height": 640
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/jsc2026e007422/jsc2026e007422~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 479,
+                        "size": 11264,
+                        "height": 640
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/jsc2026e007422/jsc2026e007422~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3537,
+                        "width": 2651,
+                        "size": 769024
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009211/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-05T00:00:00Z",
+                        "description": "art002e009211 (April 6, 2026) - Artemis II mission specialist and CSA (Canadian Space Agency) astronaut Jeremy Hansen enjoys a shave inside the Orion spacecraft during Flight Day 5 and ahead of the crew's lunar flyby on April 6, 2026.",
+                        "description_508": "017A6548.NEF",
+                        "keywords": [
+                            "Jeremy Hansen",
+                            "NASA",
+                            "Artemis II",
+                            "Orion"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009211",
+                        "photographer": "NASA",
+                        "title": "A Quick Shave Before Lunar Flyby"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009211/art002e009211~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 297984,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009211/art002e009211~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 144384,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009211/art002e009211~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 49152,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009211/art002e009211~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 49152,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009211/art002e009211~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 4508876
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009567/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-06T00:00:00Z",
+                        "description": "art002e009567 (April 6, 2026) - NASA\u2019s Orion spacecraft captures the Moon and the Earth in one frame during the Artemis II crew\u2019s deep space journey at 6:42 p.m. ET on the sixth day of the mission. The right side of NASA\u2019s Orion spacecraft is seen lit up by the Sun. A waxing crescent Moon is visible behind it. And then, a crescent Earth, tiny compared to the Moon, is about to set below the Moon\u2019s horizon on the right. Credit: NASA",
+                        "description_508": "cmasaw3_20260406223414_017.JPG",
+                        "keywords": [
+                            "Artemis",
+                            "Artemis II",
+                            "Orion",
+                            "Orion Spacecraft",
+                            "Moon",
+                            "Earth",
+                            "Lunar Flyby"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009567",
+                        "photographer": "NASA",
+                        "title": "Orion POV: Destination and Home"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009567/art002e009567~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 135168,
+                        "height": 1440
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009567/art002e009567~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 69632,
+                        "height": 960
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009567/art002e009567~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 22528,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009567/art002e009567~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 22528,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009567/art002e009567~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3000,
+                        "width": 4000,
+                        "size": 539648
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009290/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-06T00:00:00Z",
+                        "description": "art002e009290 (April 6, 2026) \u2013 Artemis II Commander Reid Wiseman peers out the window of the Orion spacecraft just as his first lunar observation period of the day begins. Throughout the course of the sixth day of the mission, Wiseman and his crewmates took turns at the windows, capturing images and video of the Moon, along with recorded observations. The astronauts are members of the science team, and the data they collect will shape the future of lunar science.",
+                        "description_508": "017A6989.NEF",
+                        "keywords": [
+                            "Artemis",
+                            "Artemis II",
+                            "Reid Wiseman",
+                            "Orion",
+                            "Spacecraft",
+                            "Science"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009290",
+                        "photographer": "NASA",
+                        "title": "Crew Scientist"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009290/art002e009290~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 112640,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009290/art002e009290~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 48128,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009290/art002e009290~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 14336,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009290/art002e009290~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 14336,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009290/art002e009290~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 1902592
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e004440/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-03T00:00:00Z",
+                        "description": "art002e004440 (April 3, 2026) - NASA astronaut Christina Koch is illuminated by a screen inside the darkened Orion spacecraft on the third day of the agency's Artemis II mission. To the right of the image's center, CSA (Canadian Space Agency) astronaut Jeremy Hansen is seen in profile peering out of one of Orion's windows. Lights are turned off to avoid glare on the windows.",
+                        "description_508": "017A6178.NEF",
+                        "keywords": [
+                            "Artemis II",
+                            "NASA",
+                            "Orion",
+                            "Christina Koch",
+                            "Jeremy Hansen"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e004440",
+                        "photographer": "NASA",
+                        "title": "Illuminated in Orion ",
+                        "album": [
+                            "Artemis_II"
+                        ]
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004440/art002e004440~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 335872,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004440/art002e004440~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 126976,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004440/art002e004440~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 30720,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004440/art002e004440~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 30720,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004440/art002e004440~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 6081740
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009571/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-07T00:00:00Z",
+                        "description": "art002e009571 (April 6, 2026) - The Moon, backlit by the Sun during a solar eclipse, is photographed by NASA\u2019s Orion spacecraft on April 6, 2026, during the Artemis II mission. Orion is visible in the foreground on the left. Earth is reflecting sunlight at the left edge of the Moon, which is slightly brighter than the rest of the disk. The bright spot visible just below the Moon\u2019s bottom right edge is Saturn. Beyond that, the bright spot at the right edge of the image is Mars. Credit: NASA",
+                        "description_508": "cmasaw3_20260407011044.JPG",
+                        "keywords": [
+                            "Artemis",
+                            "Artemis II",
+                            "Orion Spacecraft",
+                            "Orion",
+                            "Solar Eclipse",
+                            "Lunar Flyby",
+                            "Moon"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009571",
+                        "photographer": "NASA",
+                        "title": "Eclipsed: A View from Orion"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009571/art002e009571~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 172032,
+                        "height": 1440
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009571/art002e009571~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 76800,
+                        "height": 960
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009571/art002e009571~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 18432,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009571/art002e009571~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 18432,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009571/art002e009571~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3000,
+                        "width": 4000,
+                        "size": 707584
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009299/collection.json",
+                "data": [
+                    {
+                        "album": [
+                            "Artemis_II"
+                        ],
+                        "center": "JSC",
+                        "date_created": "2026-04-06T00:00:00Z",
+                        "description": "art002e009299 (April 6, 2026) \u2013 Captured from the Orion spacecraft near the end of the Artemis II lunar flyby on April 6, this image shows the Sun beginning to peek out from behind the Moon as the eclipse transitions out of totality. Only a portion of the Moon is visible in frame, its curved edge revealing a bright sliver of sunlight returning after nearly an hour of darkness.   In final moments of the eclipse observed by the crew, the reemerging light creates a sharp contrast against the Moon\u2019s silhouette and reveals lunar topography not usually visible along the lunar limb.  This fleeting phase captures the dynamic alignment of the Sun, Moon, and spacecraft as Orion continues its journey back from the far side of the Moon.",
+                        "description_508": "015B2552.NEF",
+                        "keywords": [
+                            "Artemis II",
+                            "Artemis II Mission",
+                            "Artemis 2 Mission",
+                            "Lunar Flyby",
+                            "Solar Eclipse"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009299",
+                        "photographer": "NASA",
+                        "title": "Solar Eclipse Emergence from Orion"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009299/art002e009299~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 51200,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009299/art002e009299~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 21504,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009299/art002e009299~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 6348,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009299/art002e009299~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 6348,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009299/art002e009299~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 804864
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009296/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-06T00:00:00Z",
+                        "description": "art002e009296 (April 6, 2026) \u2013 Midway through their lunar observation period, the Artemis II crew members \u2013 Reid Wiseman, Victor Glover, Christina Koch, and Jeremy Hansen \u2013 pause to turn the camera around for a selfie inside the Orion spacecraft.",
+                        "description_508": "IMG_0264.DNG",
+                        "keywords": [
+                            "Artemis",
+                            "Artemis II",
+                            "Moon",
+                            "Earth",
+                            "Lunar Flyby",
+                            "Orion",
+                            "Orion Spacecraft",
+                            "Reid Wiseman",
+                            "Victor Glover",
+                            "Christina Koch",
+                            "Jeremy Hansen"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009296",
+                        "photographer": "NASA",
+                        "title": "Lunar Selfie"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009296/art002e009296~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 209920,
+                        "height": 1440
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009296/art002e009296~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 113664,
+                        "height": 960
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009296/art002e009296~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 43008,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009296/art002e009296~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 43008,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009296/art002e009296~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3024,
+                        "width": 4032,
+                        "size": 824320
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009288/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-06T00:00:00Z",
+                        "description": "art002e009288 (April 6, 2026) \u2013 Earthset captured through the Orion spacecraft window at 6:41 p.m. EDT, April 6, 2026, during the Artemis II crew\u2019s flyby of the Moon. A muted blue Earth with bright white clouds sets behind the cratered lunar surface.  The dark portion of Earth is experiencing nighttime. On Earth\u2019s day side, swirling clouds are visible over the Australia and Oceania region.    In the foreground, Ohm crater has terraced edges and a flat floor interrupted by central peaks. Central peaks form in complex craters when the lunar surface, liquefied on impact, splashes upwards during the crater\u2019s formation.",
+                        "description_508": "015B0546.NEF",
+                        "keywords": [
+                            "Artemis",
+                            "Artemis II",
+                            "Moon",
+                            "Earth",
+                            "Orion",
+                            "Orion Spacecraft"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009288",
+                        "photographer": "NASA",
+                        "title": "Earthset"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009288/art002e009288~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 126976,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009288/art002e009288~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 63488,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009288/art002e009288~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 19456,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009288/art002e009288~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 19456,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009288/art002e009288~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 883712
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009293/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-06T00:00:00Z",
+                        "description": "art002e009293 (April 6, 2026) \u2013 Artemis II Pilot Victor Glover and Mission Specialist Christina Koch gather images and observations of the lunar surface to share with the world during the lunar flyby on the sixth day of the mission. The crew spent approximately seven hours taking turns at the windows of the Orion spacecraft as they flew around the far side of the Moon. At closest approach, they came within 4,067 miles of the Moon\u2019s surface.",
+                        "description_508": "019A1290.NEF",
+                        "keywords": [
+                            "Artemis",
+                            "Artemis II",
+                            "Orion",
+                            "Reid Wiseman",
+                            "Victor Glover",
+                            "Christina Koch",
+                            "Orion Spacecraft",
+                            "Photography",
+                            "Lunar Flyby"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009293",
+                        "photographer": "NASA",
+                        "title": "Choreographed Camera Work"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009293/art002e009293~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 167936,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009293/art002e009293~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 66560,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009293/art002e009293~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 19456,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009293/art002e009293~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 19456,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009293/art002e009293~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 5504,
+                        "width": 8256,
+                        "size": 7130316
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009280b/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-06T00:00:00Z",
+                        "description": "art002e009280 (April 6, 2026) \u2013 Earthrise captured through the Orion spacecraft window at 7:22 p.m. ET during the Artemis II crew\u2019s flyby of the Moon\u2019s far side. Earth appears as a delicate crescent, with only its upper edge illuminated. The planet\u2019s soft blue hue and scattered white cloud systems stand out against the blackness of space, while the lower portion fades into night. Taken with a 400 mm lens, the image, Earthrise, reveals a striking alignment of Earth and Moon, with the Moon in the top foreground and the Earth below. Along the lunar horizon, rugged terrain is silhouetted against the bright crescent Earth. Both bodies are oriented with their north poles to the left and south poles to the right, offering a unique perspective of our home planet from deep space. This photo was rotated 90 degrees clockwise for standard viewing orientation. ",
+                        "description_508": "015B1036.NEF",
+                        "keywords": [
+                            "Artemis II",
+                            "Artemis II Mission",
+                            "Artemis 2 mission",
+                            "Lunar Flyby",
+                            "Earthrise"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009280b",
+                        "photographer": "NASA",
+                        "title": "Artemis Era Earthrise",
+                        "album": [
+                            "Artemis_II"
+                        ]
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009280b/art002e009280b~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 49152,
+                        "height": 1920
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009280b/art002e009280b~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 853,
+                        "size": 23552,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009280b/art002e009280b~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 426,
+                        "size": 6860,
+                        "height": 640
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009280b/art002e009280b~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 426,
+                        "size": 6860,
+                        "height": 640
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009280b/art002e009280b~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 456704
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/iss074e0150190/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-01-20T00:00:00Z",
+                        "description": "iss074e0150190 (Jan. 20, 2026) --- NASA's Kennedy Space Center in Florida is pictured from the International Space Station as it orbited 258 miles above the Sunshine State. NASA\u2019s Space Launch System (SLS) rocket and Orion spacecraft can be seen on Launch Pad 39B (right center) with Launch Pad 39A just beneath it along the Atlantic coast. Artemis II will be the first crewed mission on NASA\u2019s path to establishing a long-term presence at the Moon for science and exploration. The 10-day flight will help confirm systems and hardware needed for early human lunar exploration missions.",
+                        "description_508": "007T3948.NEF",
+                        "media_type": "image",
+                        "nasa_id": "iss074e0150190",
+                        "title": "NASA's Kennedy Space Center with Artemis II on the Launch Pad"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/iss074e0150190/iss074e0150190~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 300032,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/iss074e0150190/iss074e0150190~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 113664,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/iss074e0150190/iss074e0150190~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 25600,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/iss074e0150190/iss074e0150190~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 25600,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/iss074e0150190/iss074e0150190~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 5504,
+                        "width": 8256,
+                        "size": 14680064
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009289/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-06T00:00:00Z",
+                        "description": "art002e009289 (April 6, 2026) \u2013 The lunar surface fills the frame in sharp detail, as seen during the Artemis II lunar flyby, while a distant Earth sets in the background. This image was captured at 6:41 p.m. EDT, on April 6, 2026, just three minutes before the Orion spacecraft and its crew went behind the Moon and lost contact with Earth for 40 minutes before emerging on the other side.  In this image, the dark portion of Earth is experiencing nighttime, while on its day side, swirling clouds are visible over the Australia and Oceania region. In the foreground, Ohm crater shows terraced edges and a relatively flat floor marked by central peaks \u2014 formed when the surface rebounded upward during the impact that created the crater.",
+                        "description_508": "015B0569.NEF",
+                        "keywords": [
+                            "Artemis",
+                            "Artemis II",
+                            "Moon",
+                            "Earth",
+                            "Earthset",
+                            "Lunar Flyby",
+                            "Orion",
+                            "Orion Spacecraft"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009289",
+                        "photographer": "NASA",
+                        "title": "A Setting Earth"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009289/art002e009289~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 373760,
+                        "height": 1280
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009289/art002e009289~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 183296,
+                        "height": 853
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009289/art002e009289~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 51200,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009289/art002e009289~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 51200,
+                        "height": 426
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009289/art002e009289~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3712,
+                        "width": 5568,
+                        "size": 2306867
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e004411/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-03T00:00:00Z",
+                        "description": "art002e004411 (April 3, 2026) - The Artemis II crew is en route to the Moon on the second flight day of the mission. This photo shows the Orion spacecraft with the Moon in the distance, as captured by a camera on the tip of one of its solar array wings.",
+                        "description_508": "cmasaw3_20260403140038_073.JPG",
+                        "media_type": "image",
+                        "nasa_id": "art002e004411",
+                        "title": "Hello, Moon"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004411/art002e004411~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 148480,
+                        "height": 1440
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004411/art002e004411~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 73728,
+                        "height": 960
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004411/art002e004411~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 23552,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004411/art002e004411~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 23552,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e004411/art002e004411~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3000,
+                        "width": 4000,
+                        "size": 604160
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009566/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-06T00:00:00Z",
+                        "description": "art002e009566 (April 6, 2026) - NASA\u2019s Orion spacecraft is seen in the foreground, lit up by the Sun. A first quarter Moon is visible behind it, with sunlight coming from the right. Near the bottom right edge of the Moon, Orientale basin stands out with a black patch of ancient lava in its center. A 600-mile-wide impact crater ringed by mountains, Orientale straddles the near and far sides of the Moon. Credit: NASA",
+                        "description_508": "cmasaw3_20260406215024.JPG",
+                        "keywords": [
+                            "Artemis",
+                            "Artemis II",
+                            "Orion",
+                            "Orion Spacecraft",
+                            "Moon",
+                            "Lunar Flyby"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009566",
+                        "photographer": "NASA",
+                        "title": "Orion in the Spotlight"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009566/art002e009566~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 178176,
+                        "height": 1440
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009566/art002e009566~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 88064,
+                        "height": 960
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009566/art002e009566~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 26624,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009566/art002e009566~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 26624,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009566/art002e009566~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3000,
+                        "width": 4000,
+                        "size": 708608
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009562/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-06T00:00:00Z",
+                        "description": "art002e009562 (April 6, 2026) - The Orion spacecraft is seen in the foreground lit up by the Sun. A waxing gibbous Moon is visible in the background. Orientale basin, a 600-mile-wide impact crater ringed by mountains, is visible toward the center bottom of the Moon. This basin straddles the Moon\u2019s near and far sides. To the left of Orientale, which has a patch of ancient lava in its basin, is the far side; this is the hemisphere we don\u2019t get to see from Earth. To the right of Orientale is the near side, the hemisphere we see every day from Earth. The nearside is notable for giant, dark patches of ancient lave flows that cover its surface.",
+                        "description_508": "cmasaw3_20260406191824.JPG",
+                        "keywords": [
+                            "Artemis",
+                            "Artemis II",
+                            "Orion",
+                            "Moon",
+                            "Orion Spacecraft",
+                            "Lunar Flyby"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009562",
+                        "photographer": "NASA",
+                        "title": "Drawn by the Moon"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009562/art002e009562~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 174080,
+                        "height": 1440
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009562/art002e009562~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 88064,
+                        "height": 960
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009562/art002e009562~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 26624,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009562/art002e009562~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 26624,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009562/art002e009562~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3000,
+                        "width": 4000,
+                        "size": 657408
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009573/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-07T00:00:00Z",
+                        "description": "art002e009573 (April 6, 2026) - The Moon, seen here backlit by the Sun during a solar eclipse on April 6, 2026, is photographed by one of the cameras on the Orion spacecraft\u2019s solar array wings. Orion is visible in the foreground on the left. Earth is reflecting sunlight at the left edge of the Moon, which is slightly brighter than the rest of the disk. The bright spot visible just below the Moon\u2019s bottom right edge is Saturn. Beyond that, the bright spot at the right edge of the image is Mars. Credit: NASA",
+                        "description_508": "cmasaw3_20260407011150.JPG",
+                        "keywords": [
+                            "Artemis",
+                            "Artemis II",
+                            "Orion",
+                            "Moon",
+                            "Orion Spacecraft",
+                            "Lunar Flyby",
+                            "Solar Eclipse",
+                            "Saturn",
+                            "Mars"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009573",
+                        "photographer": "NASA",
+                        "title": "Solar Eclipse of the Heart"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009573/art002e009573~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 156672,
+                        "height": 1440
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009573/art002e009573~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 71680,
+                        "height": 960
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009573/art002e009573~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 19456,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009573/art002e009573~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 19456,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009573/art002e009573~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3000,
+                        "width": 4000,
+                        "size": 643072
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009295/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-06T00:00:00Z",
+                        "description": "art002e009295 (April 6, 2026) \u2013 Astronaut Jeremy Hansen captures an image through the camera shroud covering window 2 of the Orion spacecraft. The camera shroud, essentially a curtain with a hole for the lens to pass through, is used to prevent light from the cabin from reflecting on the windowpanes.",
+                        "description_508": "IMG_0261.DNG",
+                        "keywords": [
+                            "Artemis",
+                            "Artemis II",
+                            "Orion",
+                            "Jeremy Hansen",
+                            "Photography",
+                            "Lunar Flyby",
+                            "Orion Spacecraft"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009295",
+                        "photographer": "NASA",
+                        "title": "Photographer at Work"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009295/art002e009295~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 154624,
+                        "height": 1440
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009295/art002e009295~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 84992,
+                        "height": 960
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009295/art002e009295~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 30720,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009295/art002e009295~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 30720,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009295/art002e009295~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 6048,
+                        "width": 8064,
+                        "size": 1899520
+                    }
+                ]
+            },
+            {
+                "href": "https://images-assets.nasa.gov/image/art002e009575/collection.json",
+                "data": [
+                    {
+                        "center": "JSC",
+                        "date_created": "2026-04-07T00:00:00Z",
+                        "description": "art002e009575 (April 6, 2026) - The Sun is rising at the left edge of the Moon, ending a nearly one-hour total solar eclipse on April 6, 2026. While the Sun hid behind the Moon, the crew aboard the Orion spacecraft, pictured in the forefront, saw a Moon shrouded in night. This offered a perfect opportunity to look for rarely seen phenomena. And the moment delivered. Calling down to Earth at 9 p.m. ET the crew reported seeing six impact flashes, which are light flashes that are created when meteoroids, traveling many thousands of miles per hour, smash into the Moon\u2019s surface. Credit: NASA",
+                        "description_508": "cmasaw3_20260407012240_013.JPG",
+                        "keywords": [
+                            "Artemis",
+                            "Artemis II",
+                            "Orion",
+                            "Orion Spacecraft",
+                            "Moon",
+                            "Solar Eclipse",
+                            "Lunar Flyby"
+                        ],
+                        "media_type": "image",
+                        "nasa_id": "art002e009575",
+                        "photographer": "NASA",
+                        "title": "A Sunrise for Orion"
+                    }
+                ],
+                "links": [
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009575/art002e009575~large.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1920,
+                        "size": 169984,
+                        "height": 1440
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009575/art002e009575~medium.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 1280,
+                        "size": 75776,
+                        "height": 960
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009575/art002e009575~small.jpg",
+                        "rel": "alternate",
+                        "render": "image",
+                        "width": 640,
+                        "size": 15360,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009575/art002e009575~thumb.jpg",
+                        "rel": "preview",
+                        "render": "image",
+                        "width": 640,
+                        "size": 15360,
+                        "height": 480
+                    },
+                    {
+                        "href": "https://images-assets.nasa.gov/image/art002e009575/art002e009575~orig.jpg",
+                        "rel": "canonical",
+                        "render": "image",
+                        "height": 3000,
+                        "width": 4000,
+                        "size": 649216
+                    }
+                ]
+            }
+        ],
+        "metadata": {
+            "total_hits": 46
+        }
+    }
+}

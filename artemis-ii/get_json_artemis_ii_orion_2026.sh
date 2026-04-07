@@ -1,0 +1,1 @@
+curl -G https://images-api.nasa.gov/search --data-urlencode "q=artemis ii" --data-urlencode "description=orion" --data-urlencode "media_type=image" --data-urlencode "year_start=2026" --data-urlencode "year_end=2026" --data-urlencode "center=JSC" | python3 -m json.tool > artemis_ii_orion_2026.json
