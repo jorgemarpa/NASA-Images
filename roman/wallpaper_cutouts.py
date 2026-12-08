@@ -36,6 +36,15 @@ RESOLUTIONS = {
     "2k": (2560, 1440),
     "4k": (3840, 2160),
     "5k": (5120, 2880),
+    # Vertical phone resolutions (iPhone, Pixel, Galaxy)
+    "iphone": (1179, 2556),
+    "iphone-pro": (1206, 2622),
+    "iphone-pro-max": (1320, 2868),
+    "pixel": (1080, 2424),
+    "pixel-pro": (1280, 2856),
+    "pixel-pro-xl": (1344, 2992),
+    "galaxy": (1080, 2340),
+    "galaxy-ultra": (1440, 3120),
 }
 
 
@@ -124,7 +133,7 @@ def create_panning_movie(
     height: int = 2160,
     duration_sec: float = 10.0,
     fps: int = 30,
-    ping_pong: bool = True,
+    ping_pong: bool = False,
 ) -> Path | None:
     """Create a smooth, seamlessly looping panning .mov live wallpaper from a random image."""
     in_path = Path(input_dir)

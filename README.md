@@ -55,7 +55,7 @@ uv sync
 Or with `pip`:
 
 ```bash
-pip install pillow tqdm
+pip install pillow tqdm "imageio[ffmpeg]" numpy
 ```
 
 ### Usage
@@ -68,9 +68,14 @@ uv run roman/wallpaper_cutouts.py \
   --resolution 4k
 ```
 
-Download the Roman First Look images first, then generate 5K cutouts:
+Download the Roman First Look images first, then generate 2K cutouts and full mosaics:
 ```bash
 uv run wallpaper_cutouts.py --download --resolution 2k --num-cutouts 3 --download-full-mosaic 
+```
+
+Create a smooth, looping 5K panning `.mov` live wallpaper (15 seconds):
+```bash
+uv run roman/wallpaper_cutouts.py --pan-movie --resolution 5k --duration 15
 ```
 
 #### Options
@@ -79,7 +84,10 @@ uv run wallpaper_cutouts.py --download --resolution 2k --num-cutouts 3 --downloa
 | --- | --- | --- |
 | `--img-src-dir` | `/Users/jimartin/Pictures/roman_flo_md` | Directory containing source images |
 | `--output-dir` | `/Users/jimartin/Pictures/wallpapers` | Directory to save wallpaper cutouts |
-| `--resolution` | `4k` | Cutout size: `2k`, `4k`, or `5k` |
+| `--resolution` | `4k` | Cutout/movie size: `2k`, `4k`, `5k`, `iphone`, `iphone-pro`, `iphone-pro-max`, `pixel`, `pixel-pro`, `pixel-pro-xl`, `galaxy`, `galaxy-ultra` |
 | `--num-cutouts` | `5` | Number of random cutouts to create per image |
+| `--pan-movie` | `False` | Create a smooth panning `.mov` live wallpaper instead of static cutouts |
+| `--duration` | `10.0` | Duration of the panning movie in seconds (max `20.0`) |
+| `--fps` | `30` | Frames per second for the panning movie |
 | `--download` | `False` | Download Roman First Look images from NASA before cropping |
 | `--download-full-mosaic` | `False` | Download low-resolution full mosaic images into `--output-dir` |
