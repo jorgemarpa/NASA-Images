@@ -75,7 +75,7 @@ uv run wallpaper_cutouts.py --download --resolution 2k --num-cutouts 3 --downloa
 
 Create a smooth, looping 5K panning `.mov` live wallpaper (15 seconds):
 ```bash
-uv run roman/wallpaper_cutouts.py --pan-movie --resolution 5k --duration 15
+uv run roman/wallpaper_cutouts.py --pan-movie --resolution 5k --duration 15 --fps 30
 ```
 
 #### Options
@@ -91,3 +91,10 @@ uv run roman/wallpaper_cutouts.py --pan-movie --resolution 5k --duration 15
 | `--fps` | `30` | Frames per second for the panning movie |
 | `--download` | `False` | Download Roman First Look images from NASA before cropping |
 | `--download-full-mosaic` | `False` | Download low-resolution full mosaic images into `--output-dir` |
+
+#### Using `.mov` Files as macOS Live Wallpapers
+
+macOS does not include a built-in option in **System Settings → Wallpaper** to select a custom `.mov` file as a live desktop background. You can use them with either:
+
+1. **Desktop Live Wallpaper App**: Use **Dynamic Wallpaper**, **Live Wallpaper** (Mac App Store), **Aerial**, or **Wallpaper Engine** to select any generated `.mov` file and loop it as your desktop background.
+2. **Screen Saver**: Install **SaveHollywood** (a free macOS `.saver` plugin), then go to **System Settings → Screen Saver**, choose **SaveHollywood**, and point it to your `--output-dir` folder.
