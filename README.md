@@ -62,7 +62,7 @@ pip install pillow tqdm
 
 Create 4K cutouts from an existing local image directory:
 ```bash
-python3 roman/wallpaper_cutouts.py \
+uv run roman/wallpaper_cutouts.py \
   --img-src-dir /path/to/source/images \
   --output-dir /path/to/wallpapers \
   --resolution 4k
@@ -70,9 +70,7 @@ python3 roman/wallpaper_cutouts.py \
 
 Download the Roman First Look images first, then generate 5K cutouts:
 ```bash
-python3 roman/wallpaper_cutouts.py \
-  --download \
-  --resolution 5k
+uv run wallpaper_cutouts.py --download --resolution 2k --num-cutouts 3 --download-full-mosaic 
 ```
 
 #### Options
