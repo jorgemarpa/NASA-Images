@@ -1,0 +1,12 @@
+[project]
+name = "nasa-images"
+version = "0.1.0"
+description = "This repo collects tools to work with NASA Assets image database"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "imageio[ffmpeg]",
+    "numpy",
+    "pillow",
+    "tqdm",
+]
